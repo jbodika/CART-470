@@ -401,6 +401,24 @@ Continue of the work, how it will fit with her work, similar to her work. Affect
 ```
 
 ## Journal 10
-
-
+We met up to make some changes to the project
 ## Journal 11
+
+## Journal 12
+We met up with our client for the last time. presented infront of her we did some refinements because we noticed that the project. We were able to present the work infornt of her students they really liked the colours we picked for the tapestry and enjoyed the listening experience. they said that it felt intimate and that it feels personal. not everything needs to be coherent in order to comprehend the wrok and thats what makes it special. its a listening experience that you control. the darker the shade the louder it will be and the lighter the shade the quieter it is. 
+
+
+there's definitley more ways that this project can be expanded. such as adding some kind of haptic sensor that is triggered once the person interactign with the artpiece is close enough. i belive this mightve been an oversight on our part because of the constraints we had with the artwork and we only received it the day prior to the presentation. so we werent able to test our scanner in the same way it was going to be presented in.
+
+
+
+
+<img width="2160" height="2880" alt="image" src="https://github.com/user-attachments/assets/5e3626d7-3f65-44c7-9ada-646d5dd8c7b1" />
+
+
+
+
+
+
+
+<img width="2656" height="1770" alt="image" src="https://github.com/user-attachments/assets/3f9ed50a-3b7a-4477-8549-7cab2ed2c954" />
